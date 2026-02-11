@@ -56,7 +56,6 @@ public class UdpMulticastManager {
             }
         } catch (Exception e) {
             printError("[UDP] " + e.getMessage());
-            //e.printStackTrace(); 
         }
     }
 
@@ -79,7 +78,6 @@ public class UdpMulticastManager {
             printNetworking("[UDP] Multicasted JOIN_REQUEST.");
         } catch (Exception e) {
             printError("[UDP] " + e.getMessage());
-            e.printStackTrace();
         }
     }
 
@@ -103,7 +101,6 @@ public class UdpMulticastManager {
             printNetworking("[UDP] Sent Multicast: " + msg.type + " (Seq: " + msg.sequenceNumber + ")");
         } catch (Exception e) {
             printError("[UDP] " + e.getMessage());
-            //e.printStackTrace();
         }
     }
 }
